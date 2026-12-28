@@ -41,7 +41,7 @@ Every contract below is verified on BscScan, so its source code can be read ther
 | Warden Pass | [`0xD482f3C6B56496b3Ef551185CD1CC9C85d1Ba2c7`](https://bscscan.com/address/0xD482f3C6B56496b3Ef551185CD1CC9C85d1Ba2c7#code) |
 | Warden Market | [`0x4214C3C4943c53CAbB83d3b6292d8e3D45362D11`](https://bscscan.com/address/0x4214C3C4943c53CAbB83d3b6292d8e3D45362D11#code) |
 | YFO Staking | [`0xAB5A7605ea41511843345cabB5C230A158335db1`](https://bscscan.com/address/0xAB5A7605ea41511843345cabB5C230A158335db1#code) |
-| Launchpad | [`0x9536c50dDeE9aC2064c69a992df933caCE052b74`](https://bscscan.com/address/0x9536c50dDeE9aC2064c69a992df933caCE052b74#code) |
+| Launchpad | [`0x4f1FAb9789838DF7bB7a4e15dC63c486877547Ec`](https://bscscan.com/address/0x4f1FAb9789838DF7bB7a4e15dC63c486877547Ec#code) |
 | Token Factory | [`0x42E46bEE2AeD306483Aa9067E9103Af6b6A8E02C`](https://bscscan.com/address/0x42E46bEE2AeD306483Aa9067E9103Af6b6A8E02C#code) |
 | Token Locker | [`0x19602C75FB371f890bE6c18ce2B85Ba9bD7B5d4d`](https://bscscan.com/address/0x19602C75FB371f890bE6c18ce2B85Ba9bD7B5d4d#code) |
 | Airdrop | [`0xae76147670CAcc7a59Da4ed63076801F2C7eb4af`](https://bscscan.com/address/0xae76147670CAcc7a59Da4ed63076801F2C7eb4af#code) |
